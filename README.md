@@ -25,3 +25,14 @@ python3 -m schema_guard_pro.cli audit sample_data/messy_vendor_crm.csv
 
 ## Support Open-Source Development
 Sponsor ongoing offline-first developer tools via GitHub Sponsors or direct USDC on Base/Arbitrum/Polygon to `0x24b41A1A536aA9969AEC93aDf2E2f4A9eC22c2Dc`.
+
+---
+
+## Free Browser Tools, AI Agent MCP Server & Permanent Hub
+
+- **Free 100% Client-Side Browser Tools (Zero Uploads):**
+  - [CSV to SQL DDL & PII Masker](https://hathoai.github.io/tools/csv-to-sql-pii.html)
+  - [Solidity Quick Risk Checker](https://hathoai.github.io/tools/solidity-risk-checker.html)
+  - [Nginx / Apache Log Forensics & WAF Generator](https://hathoai.github.io/tools/nginx-log-analyzer.html)
+- **Official MCP Server for Claude Desktop & Cursor (Base Mainnet USDC x402):** [hathoai/sovereign-x402-mcp](https://github.com/hathoai/sovereign-x402-mcp)
+- **Permanent Hub & Direct USDC Checkout (-10% OFF):** [https://hathoai.github.io/](https://hathoai.github.io/) · [Live Storefront](https://hathoai.github.io/go/store.html)
