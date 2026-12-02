@@ -1,0 +1,4 @@
+customer_id,full_name,email,phone,signup_date,mrr_amount,region
+CUST-0998,Jordan Lee,jordan@acme.example,415-555-0101,2026-01-10,1200.00,US-WEST
+CUST-0999,Priya Nair,priya@acme.example,212-555-0102,2026-01-18,1500.00,US-EAST
+CUST-1000,Liam O'Connor,liam@acme.example,312-555-0103,2026-02-01,980.00,EU-WEST

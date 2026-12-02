@@ -1,0 +1,10 @@
+customer_id,full_name,email,phone,signup_date,mrr_amount,notes
+CUST-1001,  Alice Chen ,alice.chen@northstar-ops.example,+1-415-555-0199,03/15/2026,"$1,250.00",VIP account
+CUST-1002,Marcus Vance,marcus.vance@bluepeak.example,(212) 555-0142,2026/04/02,$890.50,Annual renewal
+CUST-1002,Marcus Vance,marcus.vance@bluepeak.example,(212) 555-0142,2026-04-02,$890.50,Annual renewal - duplicate row
+CUST-1003,Sofia Lindqvist,sofia@nordicgrid.example,+46 70 555 0134,15-05-2026,"€1.450,00",EU VAT exempt
+CUST-1004,David Patel,david.patel@vertexlabs.example,408-555-0177,06/01/2026,$2,400.00,SSN 123-45-6789 on file
+CUST-1005,Elena Rostova,elena@cloudbridge.example,N/A,2026-06-12,N/A,Pending contract
+CUST-1006,Kenji Sato,kenji.sato@kanto-ai.example,+1-650-555-0188,Jun 20, 2026,$1,800.00,Backup IP 192.168.14.22
+CUST-1007,Nadia Haddad,nadia@atlas-freight.example,312-555-0120,07/04/2026,$950.00,Standard tier
+CUST-1001,Alice Chen,alice.chen@northstar-ops.example,+1-415-555-0199,2026-03-15,$1,250.00,
