@@ -1,37 +1,27 @@
-# SchemaGuard Lite — Zero-Dependency Offline CSV / JSON Schema & PII Inspector
+# SchemaGuard Pro — Offline CSV Hygiene & PII Studio
 
-> **Zero external dependencies. 100% offline Python 3.9+. Runs on macOS, Windows, and Linux in 3 seconds.**
+![SchemaGuard Pro — Offline CSV Hygiene & PII Studio Cover](docs/cover.png)
 
-Keywords: `csv cleaner python, pii redaction cli, schema drift detector, offline excel csv deduplicator, utf-16 bom csv parser`
+> **Clean UTF-16/BOM CSVs & Excel workbooks, detect schema drift & mask GDPR/CCPA PII 100% locally.**
+> 100% Offline Python 3.9+ &bull; Zero External Dependencies &bull; macOS / Windows / Linux
 
-## Quickstart (3-Second Local Demo)
+[![Live Interactive Demo](https://img.shields.io/badge/Live_Demo-GitHub_Pages-10b981?style=for-the-badge)](https://hathoai.github.io/schema-guard-lite/)
+[![Buy PRO on Gumroad](https://img.shields.io/badge/Buy_PRO-Gumroad_$29-38bdf8?style=for-the-badge)](https://haminthoai.gumroad.com/l/ukjvnb?utm_source=github&utm_medium=badge&utm_campaign=schema-guard-lite)
+
+## Try Interactive Demo & Download
+- **Permanent Live Demo & Web3 USDC Checkout (-10% OFF):** [https://hathoai.github.io/schema-guard-lite/](https://hathoai.github.io/schema-guard-lite/)
+- **Buy Full PRO Desktop Web Studio on Gumroad (`$29` Personal / `$59` Agency):** [https://haminthoai.gumroad.com/l/ukjvnb](https://haminthoai.gumroad.com/l/ukjvnb?utm_source=github&utm_medium=readme&utm_campaign=schema-guard-lite)
+- **Direct USDC / USDT Treasury (Base / Arbitrum / Polygon / OP / ETH — 10% OFF):** `0x24b41A1A536aA9969AEC93aDf2E2f4A9eC22c2Dc`
+
+## 3-Second CLI Quickstart (Free MIT LITE Edition)
 ```bash
 git clone https://github.com/hathoai/schema-guard-lite.git
 cd schema-guard-lite
 python3 -m schema_guard_pro.cli audit sample_data/messy_vendor_crm.csv
 ```
 
-## Lite CLI vs. PRO Desktop Web Studio
-| Feature | Open-Source Lite CLI | PRO / Commercial Edition |
-| --- | :---: | :---: |
-| Core Offline Python Engine | Yes | Yes |
-| Zero Cloud Uploads / Privacy-First | Yes | Yes |
-| Drag-and-Drop Local Web Studio (Non-Technical UI) | — | **Included** |
-| Executive HTML5 / PDF / Excel Deliverables | — | **Included** |
-| Commercial / Agency Client License | — | **Included** |
+## Real Executive HTML5 Report Output (PRO Edition)
+![SchemaGuard Pro — Offline CSV Hygiene & PII Studio Output Proof](docs/output_proof.png)
 
-### Upgrade to PRO ($29 Personal / $59 Agency (10% OFF via USDC))
-- Drag-and-Drop Local Desktop Web Studio (non-technical friendly)
-- Native Excel `.xlsx` clean export + Dark-Mode Interactive HTML5/PDF Executive Audit Report
-- Multi-file normalized key joins + Commercial/Agency client licensing
-
-- **Buy via Gumroad (Card / PayPal):** [https://haminthoai.gumroad.com/l/ukjvnb?utm_source=github&utm_medium=readme&utm_campaign=schema-guard-lite](https://haminthoai.gumroad.com/l/ukjvnb?utm_source=github&utm_medium=readme&utm_campaign=schema-guard-lite)
-- **Direct Web3 USDC / USDT Checkout (10% OFF — Instant On-Chain Unlock):**
-  - Public Receiving Address (Base / Arbitrum / Polygon / Optimism / Ethereum): `0x24b41A1A536aA9969AEC93aDf2E2f4A9eC22c2Dc`
-
-## Sponsor Open-Source Development
-If this CLI saved you hours of manual work, you can sponsor continued development via GitHub Sponsors or send a direct USDC tip on Base/Arbitrum/Polygon to `0x24b41A1A536aA9969AEC93aDf2E2f4A9eC22c2Dc`.
-
-
-## Interactive Live Demo & Direct USDC Checkout (-10%)
-Try the interactive sandbox live or unlock PRO instantly with USDC/USDT: [https://fact-sends-jennifer-mask.trycloudflare.com/p/schema-guard-pro](https://fact-sends-jennifer-mask.trycloudflare.com/p/schema-guard-pro)
+## Support Open-Source Development
+Sponsor ongoing offline-first developer tools via GitHub Sponsors or direct USDC on Base/Arbitrum/Polygon to `0x24b41A1A536aA9969AEC93aDf2E2f4A9eC22c2Dc`.

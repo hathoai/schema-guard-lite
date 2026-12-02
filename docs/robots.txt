@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://hathoai.github.io/schema-guard-lite/sitemap.xml
