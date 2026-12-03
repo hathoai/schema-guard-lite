@@ -31,8 +31,10 @@ Sponsor ongoing offline-first developer tools via GitHub Sponsors or direct USDC
 ## Free Browser Tools, AI Agent MCP Server & Permanent Hub
 
 - **Free 100% Client-Side Browser Tools (Zero Uploads):**
+  - [Live 5-Second AI-Search (GEO) Visibility Scanner](https://hathoai.github.io/#geo-grader)
+  - [Free `llms.txt`, `robots.txt` & JSON-LD GEO Generator](https://hathoai.github.io/tools/llms-txt-geo-generator.html)
   - [CSV to SQL DDL & PII Masker](https://hathoai.github.io/tools/csv-to-sql-pii.html)
   - [Solidity Quick Risk Checker](https://hathoai.github.io/tools/solidity-risk-checker.html)
   - [Nginx / Apache Log Forensics & WAF Generator](https://hathoai.github.io/tools/nginx-log-analyzer.html)
-- **Official MCP Server for Claude Desktop & Cursor (Base Mainnet USDC x402):** [hathoai/sovereign-x402-mcp](https://github.com/hathoai/sovereign-x402-mcp)
+- **Official MCP Server for Claude Code / Desktop / Cursor (Base Mainnet USDC x402):** [hathoai/sovereign-x402-mcp](https://github.com/hathoai/sovereign-x402-mcp) · Remote Streamable HTTP: `claude mcp add --transport http sovereign-x402 https://sovereign-x402-gateway.onrender.com/mcp`
 - **Permanent Hub & Direct USDC Checkout (-10% OFF):** [https://hathoai.github.io/](https://hathoai.github.io/) · [Live Storefront](https://hathoai.github.io/go/store.html)
